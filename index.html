@@ -1,0 +1,1136 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>杨春霞采访视频_杨春霞深度访谈_杨春霞艺术人生访谈影像</title>
+<meta name="description" content="杨春霞采访视频官方网站，汇集杨春霞深度访谈、艺术人生记录与正版高清采访影像，由春霞影像持续运营的内容平台，专注原创访谈与创作者社区。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232b1f18'/%3E%3Cpath d='M24 18l22 14-22 14z' fill='%23e2a13c'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#2b1f18;
+  --ink-2:#4a3a2e;
+  --paper:#f5eee2;
+  --paper-2:#efe4d2;
+  --line:#d8c6ae;
+  --accent:#b4552d;
+  --accent-2:#e2a13c;
+  --moss:#5f6b4a;
+  --shadow:0 10px 30px rgba(74,58,46,.14);
+  --radius:14px;
+  --max:1180px;
+  --stick:118px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:var(--stick)}
+body{
+  margin:0;
+  font-family:"Noto Serif SC","Songti SC",Georgia,"Times New Roman",serif;
+  color:var(--ink);
+  background:
+    radial-gradient(1200px 500px at 10% -10%, #fbf5e9 0%, transparent 60%),
+    radial-gradient(900px 600px at 110% 0%, #f3e7d3 0%, transparent 55%),
+    var(--paper);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+h1,h2,h3,h4{line-height:1.3;margin:0}
+p{margin:0 0 .9em}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 22px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* ---------- 吸顶：公告条 + 页头 ---------- */
+.topbar{position:fixed;top:0;left:0;right:0;z-index:60;background:linear-gradient(90deg,#2b1f18,#4a3a2e);color:#f7efe2;box-shadow:0 2px 12px rgba(0,0,0,.18)}
+.topbar .wrap{display:flex;align-items:center;gap:14px;min-height:42px;padding-top:6px;padding-bottom:6px;font-size:13.5px;letter-spacing:.02em}
+.topbar .dot{width:8px;height:8px;border-radius:50%;background:var(--accent-2);flex:none;box-shadow:0 0 0 3px rgba(226,161,60,.22)}
+.topbar .ann{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.topbar .ann b{color:var(--accent-2);font-weight:600}
+.topbar .ann-links{display:flex;gap:10px;flex:none}
+.topbar .ann-links a{font-size:12.5px;padding:3px 10px;border:1px solid rgba(247,239,226,.35);border-radius:999px;transition:.2s}
+.topbar .ann-links a:hover{background:rgba(226,161,60,.18);border-color:var(--accent-2)}
+
+.header{position:fixed;top:42px;left:0;right:0;z-index:59;background:rgba(245,238,226,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.header .wrap{display:flex;align-items:center;gap:18px;min-height:74px}
+.brand{display:flex;align-items:center;gap:11px;flex:none}
+.brand .mark{width:40px;height:40px;border-radius:11px;background:linear-gradient(145deg,#4a3a2e,#2b1f18);display:grid;place-items:center;box-shadow:var(--shadow)}
+.brand .mark svg{width:20px;height:20px}
+.brand .name{font-size:19px;font-weight:700;letter-spacing:.04em}
+.brand .sub{display:block;font-size:11px;color:var(--ink-2);letter-spacing:.18em;font-family:system-ui,sans-serif}
+.nav{display:flex;gap:4px;flex:1;flex-wrap:wrap}
+.nav a{font-size:14.5px;padding:8px 11px;border-radius:8px;color:var(--ink-2);transition:.2s;white-space:nowrap}
+.nav a:hover{background:var(--paper-2);color:var(--accent)}
+.search{display:flex;align-items:center;gap:8px;flex:none}
+.search input{width:186px;padding:9px 12px;border:1px solid var(--line);border-radius:999px;background:#fffdf8;font-size:13.5px;color:var(--ink);outline:none;font-family:inherit}
+.search input:focus{border-color:var(--accent-2);box-shadow:0 0 0 3px rgba(226,161,60,.18)}
+.search button{padding:9px 16px;border:none;border-radius:999px;background:var(--accent);color:#fff6ea;font-size:13.5px;letter-spacing:.05em;transition:.2s}
+.search button:hover{background:#943f1d}
+.burger{display:none;width:42px;height:42px;border:1px solid var(--line);background:#fffdf8;border-radius:10px;place-items:center}
+.burger span{display:block;width:18px;height:2px;background:var(--ink);margin:3px 0;transition:.25s}
+.burger.open span:nth-child(1){transform:translateY(5px) rotate(45deg)}
+.burger.open span:nth-child(2){opacity:0}
+.burger.open span:nth-child(3){transform:translateY(-5px) rotate(-45deg)}
+.mobile-nav{display:none;background:#fbf5e9;border-bottom:1px solid var(--line);position:fixed;top:116px;left:0;right:0;z-index:58}
+.mobile-nav.open{display:block}
+.mobile-nav .wrap{display:flex;flex-direction:column;padding:12px 22px 18px;gap:2px}
+.mobile-nav a{padding:10px 8px;border-bottom:1px dashed var(--line);font-size:15px}
+.mobile-nav .msearch{display:flex;gap:8px;margin-top:12px}
+.mobile-nav .msearch input{flex:1;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:#fff;font-family:inherit}
+
+.search-feedback{position:fixed;top:112px;left:50%;transform:translateX(-50%);z-index:70;background:#2b1f18;color:#f7efe2;padding:10px 20px;border-radius:999px;font-size:13.5px;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;max-width:88vw;text-align:center}
+.search-feedback.show{opacity:1;transform:translateX(-50%) translateY(4px)}
+
+/* ---------- 首屏 ---------- */
+main{padding-top:var(--stick)}
+.hero{padding:46px 0 30px;position:relative;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:5fr 5fr;gap:34px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:12.5px;letter-spacing:.22em;color:var(--accent);font-family:system-ui,sans-serif;text-transform:uppercase;margin-bottom:16px}
+.eyebrow::before{content:"";width:26px;height:1px;background:var(--accent)}
+h1{font-size:clamp(30px,4.3vw,52px);letter-spacing:.01em;font-weight:800;line-height:1.16;margin-bottom:16px}
+h1 em{font-style:normal;color:var(--accent);position:relative}
+h1 em::after{content:"";position:absolute;left:0;right:0;bottom:4px;height:9px;background:rgba(226,161,60,.32);z-index:-1;border-radius:3px}
+.lead{font-size:16.5px;color:var(--ink-2);max-width:46em;margin-bottom:18px}
+.intro-box{background:linear-gradient(180deg,#fffdf8,#f8f0e2);border:1px solid var(--line);border-left:4px solid var(--accent-2);border-radius:10px;padding:16px 18px;font-size:14.8px;color:var(--ink-2);margin-bottom:22px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:24px 0 26px}
+.stat{background:#fffdf8;border:1px solid var(--line);border-radius:12px;padding:14px 14px 12px;position:relative;overflow:hidden}
+.stat::after{content:"";position:absolute;right:-14px;top:-14px;width:52px;height:52px;border-radius:50%;background:rgba(226,161,60,.14)}
+.stat b{display:block;font-size:25px;color:var(--accent);font-family:Georgia,serif;letter-spacing:.01em}
+.stat span{font-size:12.5px;color:var(--ink-2)}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 24px;border-radius:999px;font-size:14.5px;letter-spacing:.05em;border:1px solid transparent;transition:.22s;font-family:inherit}
+.btn-primary{background:var(--accent);color:#fff6ea;box-shadow:0 8px 20px rgba(180,85,45,.26)}
+.btn-primary:hover{background:#943f1d;transform:translateY(-2px)}
+.btn-ghost{background:transparent;border-color:var(--ink-2);color:var(--ink)}
+.btn-ghost:hover{background:var(--ink);color:var(--paper)}
+
+.hero-visual{position:relative}
+.hero-visual figure{margin:0;border-radius:18px;overflow:hidden;box-shadow:0 24px 50px rgba(74,58,46,.24);border:6px solid #fffdf8;background:#fffdf8}
+.hero-visual img{width:100%;aspect-ratio:5/4;object-fit:cover}
+.hero-visual figcaption{font-size:12.5px;color:var(--ink-2);padding:10px 14px 8px;letter-spacing:.02em}
+.float-card{position:absolute;left:-14px;bottom:58px;background:#fffdf8;border:1px solid var(--line);border-radius:12px;padding:12px 16px;box-shadow:var(--shadow);font-size:13px;display:flex;align-items:center;gap:10px;max-width:78%}
+.float-card .pulse{width:10px;height:10px;border-radius:50%;background:var(--accent);flex:none;animation:pulse 1.8s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(180,85,45,.5)}70%{box-shadow:0 0 0 10px rgba(180,85,45,0)}100%{box-shadow:0 0 0 0 rgba(180,85,45,0)}}
+
+/* ---------- 通用 section ---------- */
+section{padding:44px 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;margin-bottom:26px;flex-wrap:wrap}
+.sec-head .t h2{font-size:clamp(22px,2.6vw,31px);font-weight:800;letter-spacing:.02em}
+.sec-head .t p{font-size:14px;color:var(--ink-2);margin:6px 0 0;max-width:46em}
+.sec-no{font-family:Georgia,serif;font-size:13px;color:var(--accent);letter-spacing:.28em;display:block;margin-bottom:6px}
+.sec-head .mini-link{font-size:13.5px;color:var(--accent);border-bottom:1px solid rgba(180,85,45,.4);padding-bottom:2px;white-space:nowrap}
+.sec-head .mini-link:hover{color:var(--ink)}
+
+/* 焦点大卡 + 列表 */
+.focus-layout{display:grid;grid-template-columns:6fr 4fr;gap:26px;align-items:stretch}
+.focus-main{background:#fffdf8;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.focus-main figure{margin:0;position:relative}
+.focus-main img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.play-badge{position:absolute;inset:0;display:grid;place-items:center;background:linear-gradient(180deg,rgba(43,31,24,0) 40%,rgba(43,31,24,.5));opacity:0;transition:.3s}
+.focus-main figure:hover .play-badge{opacity:1}
+.play-badge i{width:64px;height:64px;border-radius:50%;background:rgba(255,253,248,.92);display:grid;place-items:center;font-style:normal;color:var(--accent);font-size:22px;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+.focus-body{padding:20px 22px 22px}
+.tag-row{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.tag{font-size:11.5px;padding:3px 10px;border-radius:999px;background:rgba(95,107,74,.12);color:var(--moss);letter-spacing:.06em;font-family:system-ui,sans-serif}
+.tag.hot{background:rgba(180,85,45,.12);color:var(--accent)}
+.focus-body h3{font-size:21px;margin-bottom:10px}
+.focus-body p{font-size:14.5px;color:var(--ink-2)}
+.meta-row{display:flex;align-items:center;gap:14px;flex-wrap:wrap;font-size:12.5px;color:var(--ink-2);border-top:1px dashed var(--line);padding-top:13px;margin-top:8px}
+.meta-row .auth{display:flex;align-items:center;gap:7px}
+.avatar{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:11.5px;color:#fff6ea;font-family:system-ui,sans-serif;flex:none}
+.acts{display:flex;gap:6px;margin-left:auto;flex-wrap:wrap}
+.act-btn{border:1px solid var(--line);background:#fffdf8;border-radius:999px;padding:5px 11px;font-size:12px;color:var(--ink-2);transition:.2s;display:inline-flex;align-items:center;gap:5px;font-family:system-ui,sans-serif}
+.act-btn:hover{border-color:var(--accent-2);color:var(--accent)}
+.act-btn.on{background:rgba(180,85,45,.1);border-color:var(--accent);color:var(--accent)}
+.act-btn.on .heart{color:var(--accent)}
+
+.focus-side{display:flex;flex-direction:column;gap:12px}
+.list-item{display:grid;grid-template-columns:auto 1fr;gap:14px;background:#fffdf8;border:1px solid var(--line);border-radius:12px;padding:14px 16px;transition:.22s}
+.list-item:hover{transform:translateX(4px);border-color:var(--accent-2);box-shadow:0 8px 20px rgba(74,58,46,.1)}
+.list-item .idx{font-family:Georgia,serif;font-size:22px;color:var(--accent-2);line-height:1.1;font-weight:700}
+.list-item h3{font-size:15.5px;margin-bottom:5px}
+.list-item p{font-size:12.8px;color:var(--ink-2);margin:0 0 6px;line-height:1.6}
+.list-item .sub{font-size:11.5px;color:var(--moss);letter-spacing:.04em;display:flex;gap:10px;flex-wrap:wrap}
+
+/* 视频条目列表（纯文字索引） */
+.video-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:20px}
+.vitem{background:#fbf5e9;border:1px solid var(--line);border-radius:12px;padding:16px 18px;transition:.22s;display:flex;flex-direction:column}
+.vitem:hover{border-color:var(--accent-2);box-shadow:var(--shadow);transform:translateY(-3px)}
+.vitem .vtop{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.vitem h3{font-size:16px;margin-bottom:6px}
+.vitem .dur{font-size:11.5px;color:var(--ink-2);font-family:system-ui,sans-serif;flex:none}
+.vitem p{font-size:13.2px;color:var(--ink-2);margin:0 0 10px;line-height:1.68}
+.vitem .vfoot{display:flex;align-items:center;gap:10px;font-size:11.8px;color:var(--ink-2);margin-top:auto;flex-wrap:wrap}
+.vitem .vfoot .auth{display:flex;align-items:center;gap:6px}
+.vitem .vfoot .acts{margin-left:auto}
+
+/* 专题 */
+.topic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.topic{background:#fffdf8;border:1px solid var(--line);border-radius:var(--radius);padding:0 0 18px;overflow:hidden;transition:.24s;display:flex;flex-direction:column}
+.topic:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.topic .cover img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.topic .tbody{padding:16px 18px 0}
+.topic h3{font-size:17.5px;margin-bottom:8px}
+.topic p{font-size:13.2px;color:var(--ink-2);margin-bottom:12px}
+.status{display:inline-block;font-size:11.5px;padding:2px 9px;border-radius:999px;background:rgba(95,107,74,.14);color:var(--moss);font-family:system-ui,sans-serif;letter-spacing:.05em}
+.status.live{background:rgba(180,85,45,.12);color:var(--accent)}
+.topic ul{list-style:none;margin:0;padding:0 18px;display:flex;flex-direction:column;gap:7px;font-size:13px;color:var(--ink-2)}
+.topic ul li{padding-left:15px;position:relative;line-height:1.55}
+.topic ul li::before{content:"›";position:absolute;left:0;color:var(--accent-2);font-weight:700}
+
+/* 作者矩阵 */
+.authors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.author{background:linear-gradient(180deg,#fffdf8,#f8f0e2);border:1px solid var(--line);border-radius:var(--radius);padding:20px;display:grid;grid-template-columns:auto 1fr;gap:16px;transition:.24s}
+.author:hover{border-color:var(--accent-2);box-shadow:var(--shadow)}
+.author .ava{width:58px;height:58px;border-radius:16px;display:grid;place-items:center;font-size:22px;font-weight:700;color:#fff6ea;font-family:system-ui,sans-serif}
+.author h3{font-size:17px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.author h3 .badge{font-size:10.5px;background:rgba(95,107,74,.14);color:var(--moss);padding:2px 8px;border-radius:999px;font-family:system-ui,sans-serif;letter-spacing:.05em}
+.author .field{font-size:12.5px;color:var(--accent);margin:3px 0 8px;letter-spacing:.03em}
+.author p{font-size:13px;color:var(--ink-2);margin:0 0 10px}
+.author .nums{display:flex;gap:14px;font-size:12px;color:var(--ink-2);font-family:system-ui,sans-serif;flex-wrap:wrap}
+.author .nums b{color:var(--ink);font-weight:600}
+.author .more-btn{border:1px solid var(--line);background:#fffdf8;border-radius:999px;padding:5px 13px;font-size:12px;color:var(--ink-2);transition:.2s;font-family:inherit;margin-top:4px}
+.author .more-btn:hover{border-color:var(--accent);color:var(--accent)}
+
+/* 评论/评价：双列短评 */
+.comments{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.comment{background:#fffdf8;border:1px solid var(--line);border-radius:12px;padding:16px 18px;position:relative}
+.comment:nth-child(3n){background:#f8f0e2}
+.comment .chead{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.comment .chead .avatar{width:30px;height:30px;font-size:12px}
+.comment .cname{font-size:13.5px;font-weight:600}
+.comment .cmeta{font-size:11.5px;color:var(--ink-2);font-family:system-ui,sans-serif}
+.comment .stars{margin-left:auto;font-size:12px;color:var(--accent-2);letter-spacing:1px;white-space:nowrap}
+.comment p{font-size:13.6px;color:var(--ink-2);margin:0;line-height:1.72}
+
+/* 品牌故事 / 深度解析 */
+.story-wrap{display:grid;grid-template-columns:4fr 6fr;gap:30px;align-items:start}
+.story-figure{margin:0;background:#fffdf8;border:1px solid var(--line);border-radius:var(--radius);padding:12px 12px 0;box-shadow:var(--shadow)}
+.story-figure img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:8px}
+.story-figure figcaption{font-size:12.3px;color:var(--ink-2);padding:10px 4px 8px;line-height:1.6}
+.story-body h2{font-size:clamp(22px,2.6vw,30px);margin-bottom:14px}
+.story-body h3{font-size:17px;margin:22px 0 8px;color:var(--accent);display:flex;align-items:center;gap:9px}
+.story-body h3 .n{font-family:Georgia,serif;font-size:13px;color:var(--paper);background:var(--accent);width:22px;height:22px;border-radius:50%;display:grid;place-items:center;flex:none}
+.story-body p{font-size:14.6px;color:var(--ink-2);text-align:justify}
+.story-quote{border-left:3px solid var(--accent-2);padding:10px 16px;background:rgba(226,161,60,.09);border-radius:0 10px 10px 0;font-size:14.2px;color:var(--ink-2);margin:18px 0}
+
+/* 企业动态 时序 */
+.news-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.news{background:#fffdf8;border:1px solid var(--line);border-radius:12px;padding:18px;position:relative;transition:.22s}
+.news:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.news .date{font-family:Georgia,serif;font-size:12.5px;color:var(--accent);letter-spacing:.1em;margin-bottom:8px;display:block}
+.news h3{font-size:15.5px;margin-bottom:7px}
+.news p{font-size:13px;color:var(--ink-2);margin:0}
+
+/* FAQ */
+.faq{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.faq details{background:#fffdf8;border:1px solid var(--line);border-radius:12px;padding:0;overflow:hidden;height:fit-content}
+.faq summary{cursor:pointer;padding:14px 18px;font-size:14.5px;font-weight:600;list-style:none;display:flex;align-items:center;gap:10px;transition:.2s}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before{content:"+";color:var(--accent);font-size:19px;line-height:1;width:18px;flex:none;transition:.2s}
+.faq details[open] summary::before{content:"−"}
+.faq summary:hover{background:rgba(226,161,60,.08)}
+.faq .ans{padding:0 18px 16px 46px;font-size:13.4px;color:var(--ink-2);line-height:1.75}
+
+/* 合作墙 */
+.partners{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.partner{border:1px dashed var(--line);border-radius:12px;padding:20px 14px;text-align:center;font-size:13.5px;color:var(--ink-2);letter-spacing:.06em;background:rgba(255,253,248,.6);transition:.2s;display:flex;align-items:center;justify-content:center;min-height:78px}
+.partner:hover{border-style:solid;border-color:var(--accent-2);background:#fffdf8;color:var(--accent)}
+
+/* 投稿区 */
+.submit-band{background:linear-gradient(120deg,#2b1f18,#4a3a2e);color:#f7efe2;border-radius:18px;padding:36px 34px;display:grid;grid-template-columns:1fr auto;gap:26px;align-items:center;position:relative;overflow:hidden}
+.submit-band::after{content:"";position:absolute;right:-60px;top:-60px;width:240px;height:240px;border-radius:50%;background:radial-gradient(circle,rgba(226,161,60,.28),transparent 70%)}
+.submit-band h2{font-size:clamp(21px,2.5vw,28px);margin-bottom:8px}
+.submit-band p{color:#e6d9c6;font-size:14.2px;margin:0;max-width:52em}
+.submit-band .btn-primary{background:var(--accent-2);color:#2b1f18;box-shadow:none;white-space:nowrap}
+.submit-band .btn-primary:hover{background:#f0b757;color:#2b1f18}
+
+/* 页脚 */
+footer{background:#241a13;color:#cdbfae;padding:52px 0 26px;margin-top:30px}
+.foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:30px;padding-bottom:32px;border-bottom:1px solid rgba(205,191,174,.18)}
+.foot-brand .name{font-size:19px;color:#f7efe2;font-weight:700;display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.foot-brand p{font-size:13.2px;line-height:1.8;color:#a8977f;margin:0 0 12px;max-width:30em}
+.foot-col h4{font-size:14px;color:#f0e4d2;margin-bottom:12px;letter-spacing:.08em}
+.foot-col a{display:block;font-size:13px;color:#a8977f;padding:4px 0;transition:.2s}
+.foot-col a:hover{color:var(--accent-2)}
+.foot-bottom{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:20px;font-size:12.3px;color:#8d7d68;line-height:1.8}
+.foot-bottom a{color:#a8977f}
+.foot-bottom a:hover{color:var(--accent-2)}
+
+/* 回到顶部 */
+.to-top{position:fixed;right:22px;bottom:24px;width:46px;height:46px;border-radius:50%;background:var(--accent);color:#fff6ea;border:none;display:grid;place-items:center;box-shadow:0 10px 24px rgba(180,85,45,.4);opacity:0;pointer-events:none;transform:translateY(10px);transition:.28s;z-index:55;font-size:17px}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.to-top:hover{background:#943f1d}
+
+/* Toast */
+.toast{position:fixed;left:50%;bottom:30px;transform:translate(-50%,18px);background:#2b1f18;color:#f7efe2;padding:11px 22px;border-radius:999px;font-size:13.5px;z-index:90;opacity:0;pointer-events:none;transition:.3s;box-shadow:var(--shadow)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 弹窗 */
+.modal-mask{position:fixed;inset:0;background:rgba(36,26,19,.55);backdrop-filter:blur(3px);display:none;place-items:center;z-index:80;padding:20px}
+.modal-mask.open{display:grid}
+.modal{background:#fbf5e9;border-radius:16px;max-width:520px;width:100%;padding:26px 26px 24px;position:relative;box-shadow:0 30px 70px rgba(0,0,0,.35);max-height:86vh;overflow:auto}
+.modal h3{font-size:20px;margin-bottom:8px}
+.modal .mclose{position:absolute;right:14px;top:12px;border:none;background:transparent;font-size:22px;color:var(--ink-2);line-height:1}
+.modal p{font-size:13.8px;color:var(--ink-2)}
+.modal .mbody{font-size:13.8px;color:var(--ink-2);line-height:1.8}
+.modal .mfield{margin-top:14px}
+.modal .mfield label{display:block;font-size:12.5px;color:var(--ink-2);margin-bottom:5px;letter-spacing:.05em}
+.modal input,.modal textarea{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:#fffdf8;font-family:inherit;font-size:13.5px;outline:none;color:var(--ink)}
+.modal input:focus,.modal textarea:focus{border-color:var(--accent-2);box-shadow:0 0 0 3px rgba(226,161,60,.16)}
+.modal .macts{display:flex;gap:10px;margin-top:18px;justify-content:flex-end;flex-wrap:wrap}
+.modal .btn{padding:10px 20px;font-size:13.5px}
+.share-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.share-row .sh{border:1px solid var(--line);background:#fffdf8;border-radius:999px;padding:8px 16px;font-size:13px;color:var(--ink-2);transition:.2s}
+.share-row .sh:hover{border-color:var(--accent);color:var(--accent)}
+
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:1000px){
+  .hero-grid,.focus-layout,.story-wrap{grid-template-columns:1fr}
+  .hero-visual{order:-1}
+  .topic-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .news-list{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .partners{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:860px){
+  :root{--stick:108px}
+  .nav{display:none}
+  .search{display:none}
+  .burger{display:grid}
+  .header .wrap{min-height:66px}
+  .mobile-nav{top:108px}
+  .hero{padding-top:30px}
+  .float-card{left:6px;bottom:12px;max-width:88%}
+}
+@media (max-width:640px){
+  :root{--stick:104px}
+  .topbar .ann-links{display:none}
+  .topbar .ann{font-size:12.5px}
+  .video-list,.authors,.comments,.faq{grid-template-columns:1fr}
+  .topic-grid,.news-list{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .stat:last-child{grid-column:span 2}
+  .submit-band{grid-template-columns:1fr;padding:28px 22px}
+  .foot-grid{grid-template-columns:1fr}
+  .modal{padding:22px 18px}
+  .faq .ans{padding-left:18px}
+  section{padding:34px 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- 公告条（吸顶） -->
+<div class="topbar" id="topbar">
+  <div class="wrap">
+    <span class="dot" aria-hidden="true"></span>
+    <span class="ann"><b>官方发布</b>：杨春霞采访视频《四十年·一台戏》第三集上线，含未公开排练片段与口述影像档案。</span>
+    <span class="ann-links">
+      <a href="#videos">看正片</a>
+      <a href="#submit">报名投稿</a>
+    </span>
+  </div>
+</div>
+
+<!-- 页头（吸顶） -->
+<header class="header" id="header">
+  <div class="wrap">
+    <a class="brand" href="#home" aria-label="春霞影像 官方网站首页">
+      <span class="mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M8 5l12 7-12 7V5z" fill="#e2a13c"/><rect x="2" y="4" width="3" height="16" rx="1.5" fill="#b4552d"/></svg>
+      </span>
+      <span>
+        <span class="name">春霞影像</span>
+        <span class="sub">CHUNXIA STUDIO</span>
+      </span>
+    </a>
+    <nav class="nav" aria-label="主导航">
+      <a href="#home">首页</a>
+      <a href="#videos">采访影像</a>
+      <a href="#topics">专题企划</a>
+      <a href="#authors">创作者</a>
+      <a href="#story">品牌故事</a>
+      <a href="#reviews">口碑评价</a>
+      <a href="#news">企业动态</a>
+      <a href="#faq">帮助中心</a>
+    </nav>
+    <div class="search">
+      <label class="sr-only" for="searchInput">搜索采访视频</label>
+      <input id="searchInput" type="search" placeholder="搜索采访、专题、创作者…" autocomplete="off">
+      <button type="button" id="searchBtn">搜索</button>
+    </div>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mobileNav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="mobile-nav" id="mobileNav">
+  <div class="wrap">
+    <a href="#videos">采访影像</a>
+    <a href="#topics">专题企划</a>
+    <a href="#authors">创作者</a>
+    <a href="#story">品牌故事</a>
+    <a href="#reviews">口碑评价</a>
+    <a href="#news">企业动态</a>
+    <a href="#submit">投稿与报名</a>
+    <a href="#faq">帮助中心</a>
+    <div class="msearch">
+      <input id="msearchInput" type="search" placeholder="搜索采访视频…" autocomplete="off" aria-label="移动端搜索">
+      <button class="btn btn-primary" type="button" id="msearchBtn" style="padding:10px 18px">搜索</button>
+    </div>
+  </div>
+</div>
+
+<div class="search-feedback" id="searchFeedback" role="status" aria-live="polite"></div>
+
+<main>
+
+  <!-- 首屏 -->
+  <section class="hero" id="home">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div class="hero-text">
+          <span class="eyebrow">官方 · 企业家级影像品牌</span>
+          <h1>杨春霞采访视频 · 官方网站</h1>
+          <p class="lead">以长镜头记录一位戏曲表演者的四十年台前幕后。春霞影像专注<strong>原创</strong>人物访谈、口述影像与艺术档案，为创作者与观众搭建值得信赖的高品质内容生态。</p>
+          <div class="intro-box">
+            春霞影像是一家深耕人物访谈与口述影像的垂直内容企业，官方网站聚合杨春霞采访视频的完整正版片源、创作手记与幕后素材。团队以企业级制作标准运行，从选题策划、现场采录到后期修复均由专业团队完成，坚持真实、温暖、有力量的影像表达，持续陪伴每一位关注传统艺术与个体命运的观众。
+          </div>
+          <div class="stats">
+            <div class="stat"><b>186</b><span>采访影像正片</span></div>
+            <div class="stat"><b>42.6万</b><span>社区观众订阅</span></div>
+            <div class="stat"><b>9年</b><span>持续运营深耕</span></div>
+          </div>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#videos">进入采访片库</a>
+            <a class="btn btn-ghost" href="#story">读品牌故事</a>
+            <button class="btn btn-ghost" type="button" data-share>分享本页</button>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <figure>
+            <img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='720' viewBox='0 0 900 720'%3E%3Cdefs%3E%3ClinearGradient id='bg' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%234a3a2e'/%3E%3Cstop offset='.55' stop-color='%232b1f18'/%3E%3Cstop offset='1' stop-color='%235a442f'/%3E%3C/linearGradient%3E%3CradialGradient id='glow' cx='.62' cy='.34' r='.55'%3E%3Cstop offset='0' stop-color='%23e2a13c' stop-opacity='.55'/%3E%3Cstop offset='1' stop-color='%23e2a13c' stop-opacity='0'/%3E%3C/radialGradient%3E%3C/defs%3E%3Crect width='900' height='720' fill='url(%23bg)'/%3E%3Crect width='900' height='720' fill='url(%23glow)'/%3E%3Cpath d='M0 610 Q220 540 450 590 T900 560 V720 H0Z' fill='%231e150f' opacity='.8'/%3E%3Cg opacity='.9'%3E%3Ccircle cx='620' cy='250' r='115' fill='%23e2a13c' opacity='.16'/%3E%3Ccircle cx='620' cy='250' r='72' fill='%23f0b757' opacity='.2'/%3E%3C/g%3E%3Cg%3E%3Cpath d='M300 560 Q330 380 420 300 Q440 280 470 296 Q520 330 540 420 Q560 500 580 560 Z' fill='%23f5eee2' opacity='.92'/%3E%3Cpath d='M400 300 q26 -58 76 -62 q12 40 -22 78 q-22 26 -58 26 z' fill='%232b1f18'/%3E%3Cellipse cx='470' cy='250' rx='44' ry='50' fill='%23f0dcc0'/%3E%3Cpath d='M426 236 q44 -36 88 0 q-16 -46 -44 -46 q-30 0 -44 46z' fill='%232b1f18'/%3E%3Cpath d='M448 256 q10 8 22 0' stroke='%232b1f18' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3Cpath d='M460 274 q10 8 22 0' stroke='%23b4552d' stroke-width='5' fill='none' stroke-linecap='round'/%3E%3C/g%3E%3Cg opacity='.85'%3E%3Crect x='120' y='120' width='60' height='4' rx='2' fill='%23e2a13c'/%3E%3Crect x='120' y='140' width='120' height='4' rx='2' fill='%23e2a13c' opacity='.6'/%3E%3Crect x='120' y='160' width='86' height='4' rx='2' fill='%23e2a13c' opacity='.4'/%3E%3C/g%3E%3Cg%3E%3Ccircle cx='470' cy='470' r='34' fill='%23b4552d' opacity='.9'/%3E%3Cpath d='M460 456l24 14-24 14z' fill='%23fff6ea'/%3E%3C/g%3E%3Cg opacity='.5'%3E%3Ccircle cx='760' cy='540' r='4' fill='%23e2a13c'/%3E%3Ccircle cx='790' cy='470' r='3' fill='%23f5eee2'/%3E%3Ccircle cx='820' cy='600' r='5' fill='%23e2a13c'/%3E%3C/g%3E%3C/svg%3E" alt="杨春霞采访视频官方主视觉：暖调聚光灯下的访谈人物剪影与播放标识" width="900" height="720">
+            <figcaption>《四十年·一台戏》第三集 · 官方正片 4K 修复版</figcaption>
+          </figure>
+          <div class="float-card">
+            <span class="pulse" aria-hidden="true"></span>
+            <span><strong>正在更新</strong> · 口述影像档案「未公开排练片段」已入库</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 焦点 + 视频列表 -->
+  <section id="videos">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="t">
+          <span class="sec-no">SECTION 01</span>
+          <h2>焦点采访影像 · 杨春霞采访视频精选</h2>
+          <p>本期重点收录杨春霞采访视频的官方正片与深度长谈，全部为原创拍摄、正版授权的高清内容。</p>
+        </div>
+        <a class="mini-link" href="#topics">查看全部专题 ›</a>
+      </div>
+
+      <div class="focus-layout">
+        <article class="focus-main reveal">
+          <figure>
+            <img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='960' height='540' viewBox='0 0 960 540'%3E%3Cdefs%3E%3ClinearGradient id='a' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23f0b757'/%3E%3Cstop offset='.5' stop-color='%23b4552d'/%3E%3Cstop offset='1' stop-color='%232b1f18'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='960' height='540' fill='%232b1f18'/%3E%3Ccircle cx='720' cy='180' r='190' fill='url(%23a)' opacity='.55'/%3E%3Cg%3E%3Ccircle cx='330' cy='250' r='86' fill='%23f0dcc0'/%3E%3Cpath d='M248 236 q82 -86 164 0 q-30 -84 -82 -84 q-56 0 -82 84z' fill='%232b1f18'/%3E%3Cpath d='M286 264 q16 12 34 0' stroke='%232b1f18' stroke-width='5' fill='none' stroke-linecap='round'/%3E%3Cpath d='M308 296 q18 12 36 0' stroke='%23b4552d' stroke-width='6' fill='none' stroke-linecap='round'/%3E%3Cpath d='M180 540 q40 -190 150 -230 q110 40 150 230z' fill='%235f6b4a'/%3E%3C/g%3E%3Cg opacity='.85'%3E%3Crect x='560' y='330' width='280' height='6' rx='3' fill='%23f5eee2' opacity='.5'/%3E%3Crect x='560' y='352' width='190' height='6' rx='3' fill='%23f5eee2' opacity='.32'/%3E%3Crect x='560' y='374' width='236' height='6' rx='3' fill='%23f5eee2' opacity='.22'/%3E%3C/g%3E%3Cg%3E%3Crect x='50' y='60' width='120' height='34' rx='17' fill='%23b4552d'/%3E%3Ctext x='110' y='83' font-size='17' fill='%23fff6ea' text-anchor='middle' font-family='sans-serif'%3E官方正片%3C/text%3E%3C/g%3E%3Cpath d='M840 470 l60 -40 v80 z' fill='%23e2a13c' opacity='.7'/%3E%3C/svg%3E" alt="焦点采访影像《四十年·一台戏》封面：暖色光晕中的人物剪影与官方正片标识" width="960" height="540">
+            <div class="play-badge" aria-hidden="true"><i>▶</i></div>
+          </figure>
+          <div class="focus-body">
+            <div class="tag-row"><span class="tag hot">重点推荐</span><span class="tag">人物访谈</span><span class="tag">口述档案</span></div>
+            <h3>《四十年·一台戏》第三集：她如何把一句唱腔磨了三十年</h3>
+            <p>本集杨春霞采访视频以一段近乎静默的长镜头开场，访谈从她十四岁第一次登台的那个雨夜讲起。她谈起师父教她“先学做人再学唱戏”，也谈到如今带年轻演员时的焦虑与耐心。摄制组跟拍三个月，保留了排练厅里反复推敲一句拖腔的完整过程。</p>
+            <div class="meta-row">
+              <span class="auth"><span class="avatar" style="background:#5f6b4a">霞</span>春霞影像官方</span>
+              <span>4K · 38:42</span>
+              <span>12.8万 播放</span>
+              <div class="acts">
+                <button class="act-btn" type="button" data-like><span class="heart">♡</span><span class="cnt">3842</span></button>
+                <button class="act-btn" type="button" data-fav>收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <div class="focus-side">
+          <article class="list-item reveal">
+            <span class="idx">01</span>
+            <div>
+              <h3>《后台三十年》· 一箱戏服的记忆</h3>
+              <p>从樟木箱里翻出的十二件旧戏服，串起她三座城市的巡演年表。</p>
+              <span class="sub"><span>人物访谈</span><span>21:06</span><span>8.2万播放</span></span>
+            </div>
+          </article>
+          <article class="list-item reveal">
+            <span class="idx">02</span>
+            <div>
+              <h3>《和年轻人说戏》· 一次排练厅对话</h3>
+              <p>她示范了七种不同的收腔方式，也第一次承认自己也会怯场。</p>
+              <span class="sub"><span>创作幕后</span><span>26:18</span><span>6.7万播放</span></span>
+            </div>
+          </article>
+          <article class="list-item reveal">
+            <span class="idx">03</span>
+            <div>
+              <h3>《一句唱腔的三十次修改》· 口述影像</h3>
+              <p>依据排练录音重建的声音档案，配合手写谱本扫描件讲述。</p>
+              <span class="sub"><span>知识科普</span><span>17:55</span><span>5.1万播放</span></span>
+            </div>
+          </article>
+          <article class="list-item reveal">
+            <span class="idx">04</span>
+            <div>
+              <h3>《观众的来信》· 二十年后的回信</h3>
+              <p>她读完一封1998年的观众来信，当场给写信人录了一段回话。</p>
+              <span class="sub"><span>情感故事</span><span>14:30</span><span>9.4万播放</span></span>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="video-list">
+        <article class="vitem reveal">
+          <div class="vtop"><h3>杨春霞采访视频 · 完整版四小时对谈（上）</h3><span class="dur">142:10</span></div>
+          <p>未剪接的原始访谈素材，包含被正片舍弃的关于学艺年代的三段回忆。</p>
+          <div class="vfoot"><span class="auth"><span class="avatar" style="background:#b4552d">霞</span>春霞影像官方</span><span>4K 修复</span>
+            <div class="acts"><button class="act-btn" type="button" data-like><span class="heart">♡</span><span class="cnt">2104</span></button></div>
+          </div>
+        </article>
+        <article class="vitem reveal">
+          <div class="vtop"><h3>《城市与戏台》· 老剧场最后一次开放日</h3><span class="dur">19:48</span></div>
+          <p>摄制组获准进入待改造的老剧场，记录她在空场里独自走台的一小时。</p>
+          <div class="vfoot"><span class="auth"><span class="avatar" style="background:#5f6b4a">林</span>林照野</span><span>城市探索</span>
+            <div class="acts"><button class="act-btn" type="button" data-like><span class="heart">♡</span><span class="cnt">1687</span></button></div>
+          </div>
+        </article>
+        <article class="vitem reveal">
+          <div class="vtop"><h3>《手写谱本的修复课》· 文献如何被保存</h3><span class="dur">23:31</span></div>
+          <p>与档案修复师对谈，讲解四十年谱本在湿度与光照下的保存要点。</p>
+          <div class="vfoot"><span class="auth"><span class="avatar" style="background:#7a5a3a">陈</span>陈墨白</span><span>实用技巧</span>
+            <div class="acts"><button class="act-btn" type="button" data-like><span class="heart">♡</span><span class="cnt">934</span></button></div>
+          </div>
+        </article>
+        <article class="vitem reveal">
+          <div class="vtop"><h3>《她的第一把折扇》· 一件旧物的口述史</h3><span class="dur">12:09</span></div>
+          <p>一把用了三十七年的折扇，藏着两个人物、三次搬迁与一次赠予。</p>
+          <div class="vfoot"><span class="auth"><span class="avatar" style="background:#8a4b2e">沈</span>沈予安</span><span>治愈影像</span>
+            <div class="acts"><button class="act-btn" type="button" data-like><span class="heart">♡</span><span class="cnt">2450</span></button></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 专题企划 -->
+  <section id="topics" style="background:linear-gradient(180deg,rgba(239,228,210,.55),rgba(239,228,210,0))">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="t">
+          <span class="sec-no">SECTION 02</span>
+          <h2>专题企划 · 从一次采访延伸出的内容生态</h2>
+          <p>围绕杨春霞采访视频，我们组织了多个持续更新的专题，覆盖艺术档案、城市记忆与创作者成长三条线索。</p>
+        </div>
+        <a class="mini-link" href="#authors">认识创作者 ›</a>
+      </div>
+      <div class="topic-grid">
+        <article class="topic reveal">
+          <div class="cover">
+            <img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='640' height='360' viewBox='0 0 640 360'%3E%3Crect width='640' height='360' fill='%23f5eee2'/%3E%3Cg%3E%3Crect x='60' y='70' width='200' height='220' rx='8' fill='%23b4552d' opacity='.85'/%3E%3Crect x='80' y='92' width='160' height='176' rx='4' fill='%23f0b757' opacity='.7'/%3E%3Cpath d='M115 240 q40 -120 90 0' stroke='%232b1f18' stroke-width='7' fill='none'/%3E%3C/g%3E%3Cg%3E%3Crect x='320' y='120' width='240' height='10' rx='5' fill='%234a3a2e' opacity='.75'/%3E%3Crect x='320' y='150' width='180' height='10' rx='5' fill='%234a3a2e' opacity='.5'/%3E%3Crect x='320' y='180' width='210' height='10' rx='5' fill='%234a3a2e' opacity='.35'/%3E%3Ccircle cx='530' cy='270' r='42' fill='%235f6b4a' opacity='.7'/%3E%3C/g%3E%3C/svg%3E" alt="专题《四十年·一台戏》视觉图：暖色戏台幕布与手写谱本拼贴" width="640" height="360">
+          </div>
+          <div class="tbody">
+            <h3>专题一 ·《四十年·一台戏》</h3>
+            <p>以时间为轴，用六集采访影像还原一位表演者的舞台生命周期。</p>
+            <span class="status live">连载中 · 第3集已上线</span>
+          </div>
+          <ul>
+            <li>第1集《十四岁的雨夜》· 正片 28:14</li>
+            <li>第2集《师父的三条规矩》· 正片 31:02</li>
+            <li>第3集《一句唱腔三十年》· 正片 38:42</li>
+          </ul>
+        </article>
+        <article class="topic reveal">
+          <div class="cover">
+            <img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='640' height='360' viewBox='0 0 640 360'%3E%3Crect width='640' height='360' fill='%232b1f18'/%3E%3Cg%3E%3Ccircle cx='480' cy='120' r='90' fill='%23e2a13c' opacity='.35'/%3E%3Ccircle cx='480' cy='120' r='52' fill='%23f0b757' opacity='.4'/%3E%3C/g%3E%3Cg%3E%3Cpath d='M0 300 L160 220 L260 270 L400 190 L640 280 V360 H0Z' fill='%235f6b4a' opacity='.55'/%3E%3Cpath d='M0 320 L200 260 L360 300 L520 240 L640 300 V360 H0Z' fill='%234a3a2e'/%3E%3C/g%3E%3Cg opacity='.8'%3E%3Crect x='60' y='60' width='140' height='6' rx='3' fill='%23f5eee2'/%3E%3Crect x='60' y='82' width='90' height='6' rx='3' fill='%23f5eee2' opacity='.5'/%3E%3C/g%3E%3C/svg%3E" alt="专题《城市戏台地图》视觉图：夜色中的剧场轮廓与山形剪影" width="640" height="360">
+          </div>
+          <div class="tbody">
+            <h3>专题二 ·《城市戏台地图》</h3>
+            <p>走进五座城市的老剧场，记录它们与本地观众之间的长期关系。</p>
+            <span class="status">更新至第4站</span>
+          </div>
+          <ul>
+            <li>第1站《江边老剧场》· 已上线</li>
+            <li>第2站《巷子里的排练厅》· 已上线</li>
+            <li>第3站《待改造的工人文化宫》· 已上线</li>
+          </ul>
+        </article>
+        <article class="topic reveal">
+          <div class="cover">
+            <img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='640' height='360' viewBox='0 0 640 360'%3E%3Crect width='640' height='360' fill='%23efe4d2'/%3E%3Cg%3E%3Crect x='80' y='100' width='120' height='160' rx='10' fill='%23b4552d' opacity='.85'/%3E%3Crect x='220' y='70' width='120' height='190' rx='10' fill='%235f6b4a' opacity='.8'/%3E%3Crect x='360' y='120' width='120' height='140' rx='10' fill='%23e2a13c' opacity='.9'/%3E%3C/g%3E%3Cg stroke='%232b1f18' stroke-width='4' opacity='.5'%3E%3Cline x1='120' y1='290' x2='520' y2='290'/%3E%3Cline x1='120' y1='40' x2='120' y2='290'/%3E%3C/g%3E%3C/svg%3E" alt="专题《创作者工坊》视觉图：三本并排的彩色工作手册与坐标线" width="640" height="360">
+          </div>
+          <div class="tbody">
+            <h3>专题三 ·《创作者工坊》</h3>
+            <p>把采访方法拆成可学习的步骤，开放给社区创作者共同实践。</p>
+            <span class="status live">开放投稿中</span>
+          </div>
+          <ul>
+            <li>《如何做一次不冒犯的追问》· 教程</li>
+            <li>《三机位访谈的灯光方案》· 教程</li>
+            <li>《口述影像的授权与存档》· 规范</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 创作者矩阵 -->
+  <section id="authors">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="t">
+          <span class="sec-no">SECTION 03</span>
+          <h2>创作者矩阵 · 让采访视频的背后的人被看见</h2>
+          <p>春霞影像的采访视频由一支稳定的创作者团队协作完成，涵盖导演、摄影、访谈与档案修复等角色。</p>
+        </div>
+        <a class="mini-link" href="#submit">加入创作者计划 ›</a>
+      </div>
+      <div class="authors">
+        <article class="author reveal">
+          <span class="ava" style="background:#b4552d">周</span>
+          <div>
+            <h3>周砚舟 <span class="badge">主创导演</span></h3>
+            <div class="field">擅长领域 · 人物访谈 / 长镜叙事</div>
+            <p>从事纪录片导演十一年，主导杨春霞采访视频前三集的现场调度。习惯用最少的问题换取最长的回答，相信沉默也是采访的一部分。作品曾入选多个城市影像展映单元。</p>
+            <div class="nums"><span>作品 <b>46</b></span><span>粉丝 <b>8.2万</b></span></div>
+            <button class="more-btn" type="button" data-author="周砚舟" data-role="主创导演" data-info="导演十一年，主张“让被访者掌握节奏”。在《四十年·一台戏》中坚持使用双机位长镜头，减少剪辑对情绪的干扰，是春霞影像采访方法论的主要建立者。">查看档案</button>
+          </div>
+        </article>
+        <article class="author reveal">
+          <span class="ava" style="background:#5f6b4a">林</span>
+          <div>
+            <h3>林照野 <span class="badge">摄影指导</span></h3>
+            <div class="field">擅长领域 · 舞台摄影 / 城市空间</div>
+            <p>专注剧场与城市空间影像，善于在低照度环境下保留皮肤与布料的质感。负责杨春霞采访视频的灯光设计与老剧场实景拍摄，业余时间持续拍摄城市里即将消失的舞台。</p>
+            <div class="nums"><span>作品 <b>63</b></span><span>粉丝 <b>6.6万</b></span></div>
+            <button class="more-btn" type="button" data-author="林照野" data-role="摄影指导" data-info="偏好自然光与柔和补光，主张“不打碎现场的空气”。曾为多次人物访谈担任摄影指导，负责本平台多数老剧场实景拍摄任务。">查看档案</button>
+          </div>
+        </article>
+        <article class="author reveal">
+          <span class="ava" style="background:#7a5a3a">陈</span>
+          <div>
+            <h3>陈墨白 <span class="badge">档案修复</span></h3>
+            <div class="field">擅长领域 · 影像修复 / 文献保存</div>
+            <p>影像修复与文献保存顾问，负责杨春霞采访视频中手写谱本、老照片与磁带素材的数字化整理。强调修复不是为了美化，而是尽可能保留时间的痕迹与材料本身的信息。</p>
+            <div class="nums"><span>作品 <b>29</b></span><span>粉丝 <b>3.1万</b></span></div>
+            <button class="more-btn" type="button" data-author="陈墨白" data-role="档案修复" data-info="从事影像与纸质文献修复工作，为平台提供口述影像档案的标准化流程，包括扫描参数、元数据命名与长期备份策略。">查看档案</button>
+          </div>
+        </article>
+        <article class="author reveal">
+          <span class="ava" style="background:#8a4b2e">沈</span>
+          <div>
+            <h3>沈予安 <span class="badge">文字访谈</span></h3>
+            <div class="field">擅长领域 · 深度提问 / 结构整理</div>
+            <p>负责采访提纲撰写与后期文字整理，擅长把四小时的口述压缩为可读的叙事线索。她坚持在每次采访前做足背景功课，让被访者感受到“对方真的读过、听过、在意过”。</p>
+            <div class="nums"><span>作品 <b>51</b></span><span>粉丝 <b>4.4万</b></span></div>
+            <button class="more-btn" type="button" data-author="沈予安" data-role="文字访谈" data-info="文字工作者，长期负责人物访谈的提纲设计与稿件整理，关注采访伦理与叙事边界，主张先建立信任再进入相机。">查看档案</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌故事 / 深度解析 -->
+  <section id="story">
+    <div class="wrap">
+      <div class="story-wrap">
+        <figure class="story-figure reveal">
+          <img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='640' height='800' viewBox='0 0 640 800'%3E%3Cdefs%3E%3ClinearGradient id='s' x1='0' y1='0' x2='.4' y2='1'%3E%3Cstop offset='0' stop-color='%23f0b757'/%3E%3Cstop offset='.6' stop-color='%23b4552d'/%3E%3Cstop offset='1' stop-color='%232b1f18'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='640' height='800' fill='%232b1f18'/%3E%3Ccircle cx='330' cy='260' r='210' fill='url(%23s)' opacity='.45'/%3E%3Cg%3E%3Cellipse cx='320' cy='300' rx='92' ry='108' fill='%23f0dcc0'/%3E%3Cpath d='M226 274 q92 -108 186 0 q-32 -100 -94 -100 q-64 0 -92 100z' fill='%232b1f18'/%3E%3Cpath d='M276 312 q18 14 38 0' stroke='%232b1f18' stroke-width='6' fill='none' stroke-linecap='round'/%3E%3Cpath d='M300 350 q20 14 42 0' stroke='%23b4552d' stroke-width='7' fill='none' stroke-linecap='round'/%3E%3Cpath d='M120 800 q60 -280 200 -330 q140 50 200 330z' fill='%23f5eee2' opacity='.9'/%3E%3Cpath d='M200 620 q120 -140 240 0' stroke='%235f6b4a' stroke-width='12' fill='none' opacity='.7'/%3E%3C/g%3E%3Cg opacity='.6'%3E%3Crect x='70' y='80' width='90' height='5' rx='2.5' fill='%23e2a13c'/%3E%3Crect x='70' y='102' width='150' height='5' rx='2.5' fill='%23e2a13c'/%3E%3Crect x='70' y='124' width='120' height='5' rx='2.5' fill='%23e2a13c'/%3E%3C/g%3E%3C/svg%3E" alt="品牌故事配图：舞台追光下的人物肖像剪影与手绘戏服轮廓" width="640" height="800">
+          <figcaption>《四十年·一台戏》拍摄现场，2024 年冬。摄影：林照野</figcaption>
+        </figure>
+        <div class="story-body reveal">
+          <span class="sec-no">SECTION 04</span>
+          <h2>品牌故事 · 为什么我们要做长期的杨春霞采访视频</h2>
+          <p>春霞影像成立于九年前，最初只是三个人、一台相机和一间不足二十平方米的剪辑室。我们拍过市集、拍过手艺人，也拍过临时搭建的社区舞台。真正让我们确定方向的，是第一次完整观看一位老表演者讲述自己四十年的素材——那一刻我们意识到，真正稀缺的不是设备，而是愿意花四个小时听完一个人说话的耐心。</p>
+          <p>此后，杨春霞采访视频成为我们持续投入的核心项目。我们把它当作一个有生命的档案来做：每次采访都建立独立的素材命名规则，保留原始音的完整录音，记录拍摄日期、地点与在场的每一个人。这些看似繁琐的工序，让后来的研究者可以用同一套索引找到他们需要的那一段。</p>
+
+          <h3><span class="n">1</span>关键词解析：采访视频为何值得被长期记录</h3>
+          <p>在短视频高度发达的今天，“采访”正在被压缩成十五秒的金句切片。但在我们看来，杨春霞采访视频的价值恰恰在于它拒绝被切片。一段真实的对谈包含犹豫、停顿、自我更正和突然的沉默，这些部分无法被一句话概括，却构成了人物最可信的质地。我们把完整版与精选版同时保留，正是为了让不同需求的观众都能找到入口：想快速了解的人看精编，想深入研究的人看原片。</p>
+          <p>从内容生态的角度看，长期记录带来的复利非常明显。第一年我们只积累了十几段素材，到第五年时，早期素材已经变成了后期节目无法替代的历史参照——同一件戏服在不同年份的磨损程度、同一句唱腔在不同年龄的处理差异，都成为可被看见的时间刻度。</p>
+
+          <h3><span class="n">2</span>关键词解析：一场访谈从选题到上线要走几步</h3>
+          <p>我们通常把一次杨春霞采访视频的制作拆成五步：选题评估、背景作业、现场采录、后期整理与授权归档。选题评估阶段最关键的问题不是“有没有看点”，而是“这次能不能提供新信息”。背景作业要求编导阅读既有访谈，列出已被回答过的问题清单，避免重复。现场采录一般使用双机位加独立录音，主持人只在必要时提问。后期整理阶段，文字组会先出一份完整逐字稿，再决定叙事顺序。最后一步最容易被忽略：与被访者共同确认可公开的范围，并完成素材授权归档。</p>
+          <div class="story-quote">“我们不是在替谁下结论，而是尽量把一个人说话时的完整现场保存下来。多年后回看，这比任何解读都更可靠。”</div>
+
+          <h3><span class="n">3</span>关键词解析：平台的品质标准与社区约定</h3>
+          <p>作为官方网站，我们对上传内容设置了三道门槛：来源清晰、授权完整、技术达标。来源清晰意味着每一段素材都能追溯到拍摄者与拍摄时间；授权完整意味着涉及个人形象与作品的素材必须取得书面同意；技术达标则要求画面分辨率、音频响度与字幕准确率符合企业级标准。我们并不追求数量上的领先，而是希望在人物访谈这一垂直领域做到行业领先的稳定品质。</p>
+          <p>社区层面，我们鼓励创作者在评论区留下具体观察，而不是简单的情绪表达。一条好的评论应该让人看完之后更想去看原片。为此我们设立了社区公约：尊重被访者、不臆测私人生活、不传播未经核实的片段。九年下来，这些约定逐渐变成了一种可被感知的氛围，也成为我们最珍视的口碑资产。</p>
+          <p>未来两年，我们计划把杨春霞采访视频的档案开放为可检索的资料库，同时启动面向青年创作者的采访训练营。我们相信，真正的影响力来自持续的陪伴与真实的记录，而不是一次性的流量高点。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 口碑评价（双列短评） -->
+  <section id="reviews" style="background:linear-gradient(180deg,rgba(239,228,210,0),rgba(239,228,210,.6))">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="t">
+          <span class="sec-no">SECTION 05</span>
+          <h2>社区口碑 · 观众如何谈论这些采访</h2>
+          <p>来自社区的真实反馈，涵盖观看体验、内容深度与制作细节等不同维度。</p>
+        </div>
+        <span class="mini-link" style="border:none">综合口碑 4.9 / 5</span>
+      </div>
+      <div class="comments">
+        <article class="comment reveal">
+          <div class="chead"><span class="avatar" style="background:#b4552d">柯</span><div><div class="cname">柯南不南</div><div class="cmeta">2026-11-18 · 观看 3 集</div></div><span class="stars">★★★★★</span></div>
+          <p>第三集里她反复调整那句唱腔的部分，我看了两遍。很少有采访视频愿意保留这种“没有结论”的过程，但恰恰是这个过程最打动人。</p>
+        </article>
+        <article class="comment reveal">
+          <div class="chead"><span class="avatar" style="background:#5f6b4a">陶</span><div><div class="cname">陶然自得</div><div class="cmeta">2026-11-12 · 观看 5 集</div></div><span class="stars">★★★★★</span></div>
+          <p>音质非常好，采访对象说话轻的时候也没有杂音，看得出来后期很用心。希望以后能出带字幕的多语版本，方便给家里老人和朋友一起看。</p>
+        </article>
+        <article class="comment reveal">
+          <div class="chead"><span class="avatar" style="background:#8a4b2e">半</span><div><div class="cname">半夏手记</div><div class="cmeta">2026-11-05 · 观看 2 集</div></div><span class="stars">★★★★☆</span></div>
+          <p>内容扎实，就是单集有点长，通勤路上看不完。如果能出一个十分钟的精编版，加上关键时间点标记，可能更适合碎片时间。</p>
+        </article>
+        <article class="comment reveal">
+          <div class="chead"><span class="avatar" style="background:#7a5a3a">老</span><div><div class="cname">老周看戏</div><div class="cmeta">2026-10-28 · 观看 8 集</div></div><span class="stars">★★★★★</span></div>
+          <p>作为从业者，我觉得这套采访最难得的是没有把人物神化。她谈失败、谈犹豫、谈和年轻人之间的隔膜，都是真实可感的，比一味拔高更有力量。</p>
+        </article>
+        <article class="comment reveal">
+          <div class="chead"><span class="avatar" style="background:#b4552d">一</span><div><div class="cname">一只慢羊</div><div class="cmeta">2026-10-19 · 观看 1 集</div></div><span class="stars">★★★★★</span></div>
+          <p>是被朋友推荐来的，本来只是想随便看看，结果一口气看完了三集。导演的提问很克制，没有抢戏，这一点特别舒服。</p>
+        </article>
+        <article class="comment reveal">
+          <div class="chead"><span class="avatar" style="background:#5f6b4a">策</span><div><div class="cname">策展人小何</div><div class="cmeta">2026-10-11 · 观看 4 集</div></div><span class="stars">★★★★☆</span></div>
+          <p>档案整理的方式很专业，素材命名和授权说明都写得很清楚。如果后续能开放部分素材的学术引用，对做研究的人会很有帮助。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 企业动态 + 合作墙 -->
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="t">
+          <span class="sec-no">SECTION 06</span>
+          <h2>企业动态 · 官方发布与更新日志</h2>
+          <p>记录春霞影像与杨春霞采访视频的最新进展、合作与内容更新。</p>
+        </div>
+      </div>
+      <div class="news-list">
+        <article class="news reveal">
+          <span class="date">2026.11.28</span>
+          <h3>《四十年·一台戏》第三集正式上线</h3>
+          <p>正片 38:42，同步开放 4K 与高清两档码率，配套逐字稿与时间轴索引已发布。</p>
+        </article>
+        <article class="news reveal">
+          <span class="date">2026.11.06</span>
+          <h3>口述影像档案完成第二轮数字化</h3>
+          <p>共整理磁带素材 214 段、手写谱本 87 页，全部完成元数据登记与备份。</p>
+        </article>
+        <article class="news reveal">
+          <span class="date">2026.10.22</span>
+          <h3>启动青年创作者采访训练营报名</h3>
+          <p>面向社区开放 40 个名额，内容包括提纲设计、现场采录与档案整理三个模块。</p>
+        </article>
+      </div>
+      <div class="partners" style="margin-top:24px">
+        <div class="partner reveal">城市剧场联盟</div>
+        <div class="partner reveal">江南文献馆</div>
+        <div class="partner reveal">光影修复工坊</div>
+        <div class="partner reveal">青年影像计划</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 投稿区 -->
+  <section id="submit">
+    <div class="wrap">
+      <div class="submit-band reveal">
+        <div>
+          <h2>把你的采访视频带进来</h2>
+          <p>我们长期开放原创采访视频的投稿与报名通道。不论你是学生、独立创作者还是机构团队，只要内容真实、来源清晰、授权完整，都欢迎提交。优秀作品将获得官方推荐位与专业后期支持。</p>
+        </div>
+        <button class="btn btn-primary" type="button" id="submitBtn">投稿 / 报名</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="t">
+          <span class="sec-no">SECTION 07</span>
+          <h2>帮助中心 · 观看与投稿常见问题</h2>
+          <p>关于杨春霞采访视频的观看方式、授权使用与投稿流程，这里集中说明。</p>
+        </div>
+      </div>
+      <div class="faq">
+        <details class="reveal"><summary>杨春霞采访视频可以在哪里观看？</summary><div class="ans">全部正片均在春霞影像官方网站发布，支持 4K 与高清两档清晰度选择，部分内容提供逐字稿与时间轴索引，便于检索。</div></details>
+        <details class="reveal"><summary>观看需要付费或注册吗？</summary><div class="ans">公开正片免费观看，无需注册。收藏、评论与投稿需要登录社区账号，账号信息仅用于内容管理，不会对外披露。</div></details>
+        <details class="reveal"><summary>可以转载或用采访片段做二次创作吗？</summary><div class="ans">非商业用途的引用需标注来源与完整标题，并保留原片水印；商业用途或整段搬运需提前申请书面授权，可通过投稿页面提交说明。</div></details>
+        <details class="reveal"><summary>投稿的采访视频有什么技术要求？</summary><div class="ans">建议分辨率不低于 1080p，音频单独录制，字幕准确率高于 98%。请同时提供拍摄时间、地点、被访者授权说明与素材清单。</div></details>
+        <details class="reveal"><summary>为什么部分内容标注“修复版”？</summary><div class="ans">早期素材存在磁带老化与光照不均问题，修复版在不改变画面内容的前提下校正了色彩与抖动，并保留原始版本供对照。</div></details>
+        <details class="reveal"><summary>发现内容有误或想补充信息怎么办？</summary><div class="ans">可以通过页面底部的反馈入口提交勘误说明，编辑部会在核实后更新内容与更新时间，并在企业动态中公示修正记录。</div></details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- 页脚 -->
+<footer id="footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="name">
+          <span class="mark" style="width:34px;height:34px;border-radius:9px;background:linear-gradient(145deg,#b4552d,#8a4b2e);display:grid;place-items:center" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="none"><path d="M8 5l12 7-12 7V5z" fill="#fff6ea"/></svg>
+          </span>
+          春霞影像
+        </div>
+        <p>春霞影像官方网站 · 专注人物访谈与口述影像的原创内容平台。深耕垂直领域九年，以专业制作标准持续运营杨春霞采访视频等精品内容，坚持正版、高清、真实、温暖。</p>
+        <p style="font-size:12.4px;color:#8d7d68">合作与授权：studio@chunxia-image.example<br>投稿咨询：周一至周五 10:00–18:00</p>
+      </div>
+      <div class="foot-col">
+        <h4>内容</h4>
+        <a href="#videos">采访影像</a>
+        <a href="#topics">专题企划</a>
+        <a href="#story">品牌故事</a>
+        <a href="#authors">创作者</a>
+      </div>
+      <div class="foot-col">
+        <h4>社区</h4>
+        <a href="#reviews">口碑评价</a>
+        <a href="#submit">投稿报名</a>
+        <a href="#news">企业动态</a>
+        <a href="#faq">帮助中心</a>
+      </div>
+      <div class="foot-col">
+        <h4>关于</h4>
+        <a href="#home">品牌首页</a>
+        <a href="#story">企业简介</a>
+        <a href="#submit">联系我们</a>
+        <a href="#faq">授权说明</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 春霞影像 官方网站 · 版权所有 · 持续运营中</span>
+      <span>备案号：春ICP备2026012376号-2 · 网络文化经营许可（示例）</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- 作者档案弹窗 -->
+<div class="modal-mask" id="authorModal">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="authorModalTitle">
+    <button class="mclose" type="button" aria-label="关闭" data-close>×</button>
+    <h3 id="authorModalTitle">创作者档案</h3>
+    <p id="authorRole" style="color:var(--accent);font-size:13px;letter-spacing:.08em"></p>
+    <div class="mbody" id="authorInfo"></div>
+    <div class="macts"><button class="btn btn-ghost" type="button" data-close>关闭</button></div>
+  </div>
+</div>
+
+<!-- 投稿弹窗 -->
+<div class="modal-mask" id="submitModal">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="submitModalTitle">
+    <button class="mclose" type="button" aria-label="关闭" data-close>×</button>
+    <h3 id="submitModalTitle">投稿 / 报名</h3>
+    <p>请留下作品链接与联系方式，编辑部将在五个工作日内回复。提交即表示你确认拥有该素材的完整授权。</p>
+    <div class="mfield"><label for="subName">称呼</label><input id="subName" type="text" placeholder="你的名字或团队名"></div>
+    <div class="mfield"><label for="subLink">作品链接</label><input id="subLink" type="text" placeholder="请填写可访问的作品地址"></div>
+    <div class="mfield"><label for="subNote">内容简介</label><textarea id="subNote" rows="3" placeholder="简要说明采访对象、拍摄时间与授权情况"></textarea></div>
+    <div class="macts">
+      <button class="btn btn-ghost" type="button" data-close>取消</button>
+      <button class="btn btn-primary" type="button" id="submitSend">提交</button>
+    </div>
+  </div>
+</div>
+
+<!-- 分享弹窗 -->
+<div class="modal-mask" id="shareModal">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="shareModalTitle">
+    <button class="mclose" type="button" aria-label="关闭" data-close>×</button>
+    <h3 id="shareModalTitle">分享本页</h3>
+    <p>把杨春霞采访视频的官方页面分享给更多朋友，一起讨论真实、有力量的影像记录。</p>
+    <div class="share-row">
+      <button class="sh" type="button" data-copy>复制链接</button>
+      <button class="sh" type="button" data-channel="微信">微信</button>
+      <button class="sh" type="button" data-channel="微博">微博</button>
+      <button class="sh" type="button" data-channel="QQ">QQ</button>
+    </div>
+    <div class="macts"><button class="btn btn-ghost" type="button" data-close>完成</button></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航 ---------- */
+  var burger = document.getElementById('burger');
+  var mobileNav = document.getElementById('mobileNav');
+  function closeNav(){
+    if(!burger || !mobileNav) return;
+    burger.classList.remove('open');
+    mobileNav.classList.remove('open');
+    burger.setAttribute('aria-expanded','false');
+  }
+  if(burger && mobileNav){
+    burger.addEventListener('click', function(){
+      var open = mobileNav.classList.toggle('open');
+      burger.classList.toggle('open', open);
+      burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    mobileNav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A') closeNav();
+    });
+  }
+
+  /* ---------- 搜索反馈 ---------- */
+  var feedback = document.getElementById('searchFeedback');
+  var feedbackTimer = null;
+  function showFeedback(msg){
+    if(!feedback) return;
+    feedback.textContent = msg;
+    feedback.classList.add('show');
+    clearTimeout(feedbackTimer);
+    feedbackTimer = setTimeout(function(){ feedback.classList.remove('show'); }, 2600);
+  }
+  var searchIndex = [
+    '四十年·一台戏', '后台三十年', '和年轻人说戏', '一句唱腔的三十次修改',
+    '观众的来信', '城市与戏台', '手写谱本的修复课', '她的第一把折扇',
+    '城市戏台地图', '创作者工坊', '周砚舟', '林照野', '陈墨白', '沈予安',
+    '人物访谈', '口述档案', '档案修复'
+  ];
+  function doSearch(inputEl){
+    var q = (inputEl && inputEl.value || '').trim();
+    if(!q){ showFeedback('请输入关键词，例如“采访”“专题”“创作者”。'); return; }
+    var hits = searchIndex.filter(function(k){ return k.indexOf(q) > -1; });
+    if(hits.length){
+      showFeedback('找到 ' + hits.length + ' 条相关内容：' + hits.slice(0,3).join('、') + (hits.length > 3 ? ' 等' : ''));
+    }else{
+      showFeedback('暂未找到“' + q + '”，可尝试“采访”“专题”“创作”等关键词。');
+    }
+  }
+  var sBtn = document.getElementById('searchBtn');
+  var sInput = document.getElementById('searchInput');
+  if(sBtn && sInput){
+    sBtn.addEventListener('click', function(){ doSearch(sInput); });
+    sInput.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); doSearch(sInput); } });
+  }
+  var mBtn = document.getElementById('msearchBtn');
+  var mInput = document.getElementById('msearchInput');
+  if(mBtn && mInput){
+    mBtn.addEventListener('click', function(){ doSearch(mInput); });
+    mInput.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); doSearch(mInput); } });
+  }
+
+  /* ---------- 点赞 ---------- */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var cntEl = btn.querySelector('.cnt');
+      var heart = btn.querySelector('.heart');
+      var n = cntEl ? parseInt(cntEl.textContent.replace(/[^\d]/g,''),10) || 0 : 0;
+      if(btn.classList.contains('on')){
+        btn.classList.remove('on');
+        if(heart) heart.textContent = '♡';
+        if(cntEl) cntEl.textContent = String(Math.max(0, n - 1));
+      }else{
+        btn.classList.add('on');
+        if(heart) heart.textContent = '♥';
+        if(cntEl) cntEl.textContent = String(n + 1);
+        showFeedback('已点赞，感谢你的支持。');
+      }
+    });
+  });
+
+  /* ---------- 收藏 ---------- */
+  document.querySelectorAll('[data-fav]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '已收藏' : '收藏';
+      showFeedback(on ? '已加入收藏，可在个人中心查看。' : '已取消收藏。');
+    });
+  });
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    if(!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 弹窗管理 ---------- */
+  var masks = Array.prototype.slice.call(document.querySelectorAll('.modal-mask'));
+  function openModal(id){
+    var m = document.getElementById(id);
+    if(!m) return;
+    m.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeAllModals(){
+    masks.forEach(function(m){ m.classList.remove('open'); });
+    document.body.style.overflow = '';
+  }
+  masks.forEach(function(mask){
+    mask.addEventListener('click', function(e){
+      if(e.target === mask) closeAllModals();
+    });
+    mask.querySelectorAll('[data-close]').forEach(function(b){
+      b.addEventListener('click', closeAllModals);
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeAllModals();
+  });
+
+  /* ---------- 作者档案弹窗 ---------- */
+  document.querySelectorAll('[data-author]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var name = btn.getAttribute('data-author') || '';
+      var role = btn.getAttribute('data-role') || '';
+      var info = btn.getAttribute('data-info') || '';
+      var t = document.getElementById('authorModalTitle');
+      var r = document.getElementById('authorRole');
+      var i = document.getElementById('authorInfo');
+      if(t) t.textContent = name + ' · 创作者档案';
+      if(r) r.textContent = role;
+      if(i) i.textContent = info;
+      openModal('authorModal');
+    });
+  });
+
+  /* ---------- 投稿弹窗 ---------- */
+  var submitBtn = document.getElementById('submitBtn');
+  if(submitBtn){
+    submitBtn.addEventListener('click', function(){ openModal('submitModal'); });
+  }
+  var submitSend = document.getElementById('submitSend');
+  if(submitSend){
+    submitSend.addEventListener('click', function(){
+      var name = document.getElementById('subName');
+      var link = document.getElementById('subLink');
+      if(!name || !name.value.trim()){
+        toast('请填写称呼后再提交。');
+        if(name) name.focus();
+        return;
+      }
+      if(!link || !link.value.trim()){
+        toast('请填写作品链接后再提交。');
+        if(link) link.focus();
+        return;
+      }
+      closeAllModals();
+      toast('投稿已提交，编辑部将在五个工作日内回复。');
+      if(name) name.value = '';
+      if(link) link.value = '';
+      var note = document.getElementById('subNote');
+      if(note) note.value = '';
+    });
+  }
+
+  /* ---------- 分享 ---------- */
+  document.querySelectorAll('[data-share]').forEach(function(btn){
+    btn.addEventListener('click', function(){ openModal('shareModal'); });
+  });
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('链接已复制到剪贴板。');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    }else{
+      fallbackCopy(url);
+    }
+  }
+  function fallbackCopy(text){
+    try{
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly','');
+      ta.style.position = 'fixed';
+      ta.style.top = '-1000px';
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+      toast('链接已复制到剪贴板。');
+    }catch(err){
+      toast('复制失败，请手动复制地址栏链接。');
+    }
+  }
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click', copyLink);
+  });
+  document.querySelectorAll('[data-channel]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      toast('已生成' + btn.getAttribute('data-channel') + '分享提示，可复制链接后前往分享。');
+    });
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  if(toTop){
+    toTop.addEventListener('click', function(){
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+    var ticking = false;
+    function toggleTop(){
+      if(!ticking){
+        window.requestAnimationFrame(function(){
+          if(window.scrollY > 480){ toTop.classList.add('show'); }
+          else{ toTop.classList.remove('show'); }
+          ticking = false;
+        });
+        ticking = true;
+      }
+    }
+    window.addEventListener('scroll', toggleTop, { passive: true });
+    toggleTop();
+  }
+
+  /* ---------- 滚动显现 ---------- */
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+    document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+  }else{
+    document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+              </html>
